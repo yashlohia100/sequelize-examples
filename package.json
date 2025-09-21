@@ -1,0 +1,20 @@
+{
+  "name": "sequelize-examples",
+  "version": "1.0.0",
+  "main": "main.js",
+  "type": "module",
+  "prettier": {
+    "singleQuote": true
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "mysql2": "^3.12.0",
+    "sequelize": "^6.37.5"
+  }
+}
